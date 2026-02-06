@@ -1,0 +1,22 @@
+{
+  "name": "removecomment",
+  "version": "1.0.0",
+  "description": "Recursively remove all comments from JS/TS files",
+  "main": "dist/index.js",
+  "bin": {
+    "removecomment": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.2.1",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "ignore": "^7.0.5"
+  }
+}
